@@ -16,26 +16,21 @@ A simple FastAPI app for managing car models.
 Create and activate a virtual environment:
 
 bash
-Copy code
 python -m venv .venv
 source .venv/bin/activate  # On Windows: .venv\Scripts\activate
 Install dependencies:
 
 bash
-Copy code
 pip install -r requirements.txt
 Run the app:
 
 bash
-Copy code
 uvicorn main:app --reload
 Visit in browser:
 
 cpp
-Copy code
 http://127.0.0.1:8000
 API docs available at:
 
-arduino
-Copy code
+For a simpler test
 http://127.0.0.1:8000/docs#/# simple_FastAPI
